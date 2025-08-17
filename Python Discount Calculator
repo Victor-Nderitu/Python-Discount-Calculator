@@ -1,0 +1,12 @@
+def calculate_discount(price, discount_percent):
+    """Calculate final price after discount if discount is 20% or higher"""
+    if discount_percent >= 20:
+        return price * (1 - discount_percent / 100)
+    return price
+
+# User input and output
+original_price = float(input("Enter original price: $"))
+discount = float(input("Enter discount percentage: "))
+final_price = calculate_discount(original_price, discount)
+
+print(f"Final price: ${final_price:.2f}")
